@@ -1,0 +1,50 @@
+﻿@model KN_WEB.Models.LoginModel
+
+@{
+    Layout = "~/Views/Shared/_LayoutExterno.cshtml";
+}
+
+<div class="container mt-5">
+    <div class="row justify-content-center">
+        <div class="col-md-4">
+            <div class="card shadow">
+                <div class="card-body">
+                    <h5 class="card-title text-center mb-4">Iniciar Sesión</h5>
+
+                    @using (Html.BeginForm("Login", "Inicio"))
+                    {
+                        <!-- Identificación -->
+                        <div class="mb-3">
+                            <label for="identificacion" class="form-label">Identificación</label>
+                            <input type="text"
+                                   class="form-control"
+                                   id="Identificacion"
+                                   name="Identificacion"
+                                   placeholder="Ingrese su identificación"
+                                   required>
+                        </div>
+
+                        <!-- Contraseña -->
+                        <div class="mb-3">
+                            <label for="password" class="form-label">Contraseña</label>
+                            <input type="password"
+                                   class="form-control"
+                                   id="Contrasenna"    
+                                   name="Contrasenna"    
+                                   placeholder="Ingrese su contraseña"
+                                   required>
+                        </div>
+
+                        <!-- Botón -->
+                        <div class="d-grid">
+                            <button type="submit" class="btn btn-primary">
+                                Ingresar
+                            </button>
+                        </div>
+                    }
+
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
